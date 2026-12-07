@@ -2,14 +2,14 @@
 
 This page presents the latest data from Metacat harvesters.
 
-The dump was updated on 2026-11-30T05:05:45Z.
+The dump was updated on 2026-12-07T05:05:37Z.
 
 ## Link to data files
 
 | Collection | Link | Size |
 | :--------- | :--- | ---: |
 | Catalogues | [JSON file](data/catalogues.json) | 1.0KiB |
-| Catalogues versions | [JSON file](data/catalogues_versions.json) | 82.4KiB |
+| Catalogues versions | [JSON file](data/catalogues_versions.json) | 87.8KiB |
 | Vocabularies | [JSON file](data/vocabularies.json) | 1.5KiB |
 
 ## Link to facet values data files
@@ -30,6 +30,7 @@ The dump was updated on 2026-11-30T05:05:45Z.
 | ariadne | 2026-11-16T05:02:37Z | a2d784d1-2e9b-420f-846d-24968d5eb466 | [JSON file](data/facet_values/ariadne/a2d784d1-2e9b-420f-846d-24968d5eb466.json) | 1022.6KiB |
 | ariadne | 2026-11-23T05:02:39Z | b5567e1d-3be2-4f85-b467-bce6ac90d8f2 | [JSON file](data/facet_values/ariadne/b5567e1d-3be2-4f85-b467-bce6ac90d8f2.json) | 1.0MiB |
 | ariadne | 2026-11-30T05:02:34Z | fa3a7f6d-3b6e-446b-a344-32dad2f0c1be | [JSON file](data/facet_values/ariadne/fa3a7f6d-3b6e-446b-a344-32dad2f0c1be.json) | 1.0MiB |
+| ariadne | 2026-12-07T05:02:22Z | 2bc92354-8c24-41d1-9cff-c052b9813b0d | [JSON file](data/facet_values/ariadne/2bc92354-8c24-41d1-9cff-c052b9813b0d.json) | 1.0MiB |
 | clarin-vlo | 2026-08-31T10:23:09Z | 228608b7-f3fb-4b9d-883d-1ae94d2b92b9 | [JSON file](data/facet_values/clarin-vlo/228608b7-f3fb-4b9d-883d-1ae94d2b92b9.json) | 9.5MiB |
 | clarin-vlo | 2026-09-18T09:09:22Z | c177f479-dfe3-452f-a985-596a18a4c6d9 | [JSON file](data/facet_values/clarin-vlo/c177f479-dfe3-452f-a985-596a18a4c6d9.json) | 6.8MiB |
 | clarin-vlo | 2026-09-18T11:02:02Z | 495ac81f-33e4-4cea-88ed-8cc4161d5394 | [JSON file](data/facet_values/clarin-vlo/495ac81f-33e4-4cea-88ed-8cc4161d5394.json) | 6.8MiB |
@@ -44,6 +45,7 @@ The dump was updated on 2026-11-30T05:05:45Z.
 | clarin-vlo | 2026-11-16T05:02:45Z | a55577b2-638c-4458-a57f-dc6f3a5412b8 | [JSON file](data/facet_values/clarin-vlo/a55577b2-638c-4458-a57f-dc6f3a5412b8.json) | 14.8MiB |
 | clarin-vlo | 2026-11-23T05:02:47Z | fbcc720d-968e-4202-a42a-3c6801f20316 | [JSON file](data/facet_values/clarin-vlo/fbcc720d-968e-4202-a42a-3c6801f20316.json) | 14.8MiB |
 | clarin-vlo | 2026-11-30T05:02:43Z | a00680ee-4833-4b29-89b4-aac2d2a4c467 | [JSON file](data/facet_values/clarin-vlo/a00680ee-4833-4b29-89b4-aac2d2a4c467.json) | 14.9MiB |
+| clarin-vlo | 2026-12-07T05:02:34Z | 0ab9a0d0-3076-4fd4-9f33-b6670f08266b | [JSON file](data/facet_values/clarin-vlo/0ab9a0d0-3076-4fd4-9f33-b6670f08266b.json) | 14.9MiB |
 | gotriple | 2026-08-31T10:17:53Z | 451a8b65-fd6e-4018-b6f7-c3189b3d158f | [JSON file](data/facet_values/gotriple/451a8b65-fd6e-4018-b6f7-c3189b3d158f.json) | 14.4KiB |
 | gotriple | 2026-09-18T09:07:02Z | 65c7539b-178e-4b98-8004-c5c710f74b78 | [JSON file](data/facet_values/gotriple/65c7539b-178e-4b98-8004-c5c710f74b78.json) | 14.4KiB |
 | gotriple | 2026-09-18T10:59:54Z | 3f5c295b-82b2-4148-9d87-539187cdd22a | [JSON file](data/facet_values/gotriple/3f5c295b-82b2-4148-9d87-539187cdd22a.json) | 14.4KiB |
@@ -59,6 +61,7 @@ The dump was updated on 2026-11-30T05:05:45Z.
 | gotriple | 2026-11-16T05:00:03Z | 97252a25-b5f1-4af6-84ad-840c1d7dd061 | [JSON file](data/facet_values/gotriple/97252a25-b5f1-4af6-84ad-840c1d7dd061.json) | 14.6KiB |
 | gotriple | 2026-11-23T05:00:02Z | da40802e-90f4-474c-a70a-1d9cb97947e9 | [JSON file](data/facet_values/gotriple/da40802e-90f4-474c-a70a-1d9cb97947e9.json) | 14.6KiB |
 | gotriple | 2026-11-30T05:00:04Z | 1cea6491-3b0e-47b4-a7b4-4dd81e3daa66 | [JSON file](data/facet_values/gotriple/1cea6491-3b0e-47b4-a7b4-4dd81e3daa66.json) | 14.9KiB |
+| gotriple | 2026-12-07T05:00:03Z | 0ade7f82-aff2-4381-9ab5-76c720621e5e | [JSON file](data/facet_values/gotriple/0ade7f82-aff2-4381-9ab5-76c720621e5e.json) | 14.9KiB |
 | sshomp | 2026-08-31T10:22:57Z | 2c38ece1-218c-4176-ac95-418f278d44a8 | [JSON file](data/facet_values/sshomp/2c38ece1-218c-4176-ac95-418f278d44a8.json) | 394.9KiB |
 | sshomp | 2026-08-31T10:49:18Z | c3a5881e-e3e1-4421-bd39-8d45d6584570 | [JSON file](data/facet_values/sshomp/c3a5881e-e3e1-4421-bd39-8d45d6584570.json) | 379.2KiB |
 | sshomp | 2026-09-18T09:09:20Z | 70e60420-14f2-49ab-93ff-e70580acb472 | [JSON file](data/facet_values/sshomp/70e60420-14f2-49ab-93ff-e70580acb472.json) | 380.2KiB |
@@ -75,6 +78,7 @@ The dump was updated on 2026-11-30T05:05:45Z.
 | sshomp | 2026-11-16T05:02:43Z | bd228ff4-6d2f-4b52-8fe8-5c23959eaa52 | [JSON file](data/facet_values/sshomp/bd228ff4-6d2f-4b52-8fe8-5c23959eaa52.json) | 389.2KiB |
 | sshomp | 2026-11-23T05:02:45Z | 05666275-736a-4df6-a9d8-56d8d6bc6dce | [JSON file](data/facet_values/sshomp/05666275-736a-4df6-a9d8-56d8d6bc6dce.json) | 389.5KiB |
 | sshomp | 2026-11-30T05:02:41Z | 7282a130-81fa-4eb6-b45e-3cab24b6682e | [JSON file](data/facet_values/sshomp/7282a130-81fa-4eb6-b45e-3cab24b6682e.json) | 392.0KiB |
+| sshomp | 2026-12-07T05:02:32Z | 76897358-721e-4e1d-9cca-89276fffc0dc | [JSON file](data/facet_values/sshomp/76897358-721e-4e1d-9cca-89276fffc0dc.json) | 393.8KiB |
 
 ## Information and contacts
 

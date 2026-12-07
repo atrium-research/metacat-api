@@ -3425,5 +3425,231 @@
         "total_count": 1041166
       }
     ]
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0ade7f82-aff2-4381-9ab5-76c720621e5e",
+    "total_resources": 132417693,
+    "harvest_at": "2026-12-07T05:00:03.130907Z",
+    "harvest_status": "success",
+    "harvest_error": null,
+    "vocabularies": [
+      "triple-vocabulary"
+    ],
+    "facet_exposures": [
+      {
+        "facet": "resource-type",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 22,
+        "total_count": 35861044
+      },
+      {
+        "facet": "format",
+        "status": "gap",
+        "reason": "Format is a documented gap in the GoTriple API.",
+        "values_count": null,
+        "total_count": null
+      },
+      {
+        "facet": "discipline",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 27,
+        "total_count": 60487931
+      },
+      {
+        "facet": "source",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 39,
+        "total_count": 36068718
+      },
+      {
+        "facet": "source-2",
+        "status": "gap",
+        "reason": "GoTriple exposes no secondary source facet.",
+        "values_count": null,
+        "total_count": null
+      },
+      {
+        "facet": "subjects",
+        "status": "gap",
+        "reason": "Subjects are a documented gap in the GoTriple API.",
+        "values_count": null,
+        "total_count": null
+      }
+    ]
+  },
+  {
+    "catalogue_id": "ariadne",
+    "version_id": "2bc92354-8c24-41d1-9cff-c052b9813b0d",
+    "total_resources": 36168749,
+    "harvest_at": "2026-12-07T05:02:22.340648Z",
+    "harvest_status": "success",
+    "harvest_error": null,
+    "vocabularies": [
+      "getty-aat",
+      "aocat-resource-types"
+    ],
+    "facet_exposures": [
+      {
+        "facet": "resource-type",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 16,
+        "total_count": 4446512
+      },
+      {
+        "facet": "format",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 12,
+        "total_count": 4371826
+      },
+      {
+        "facet": "discipline",
+        "status": "implicit",
+        "reason": "The whole catalogue is archaeology, so discipline is not a queryable facet.",
+        "values_count": 1,
+        "total_count": 4446512
+      },
+      {
+        "facet": "source",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 40,
+        "total_count": 4342514
+      },
+      {
+        "facet": "source-2",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 57,
+        "total_count": 6070940
+      },
+      {
+        "facet": "subjects",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 6073,
+        "total_count": 12490445
+      }
+    ]
+  },
+  {
+    "catalogue_id": "sshomp",
+    "version_id": "76897358-721e-4e1d-9cca-89276fffc0dc",
+    "total_resources": 30744,
+    "harvest_at": "2026-12-07T05:02:32.460729Z",
+    "harvest_status": "success",
+    "harvest_error": null,
+    "vocabularies": [
+      "lcsh",
+      "sshomp-keywords"
+    ],
+    "facet_exposures": [
+      {
+        "facet": "resource-type",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 5,
+        "total_count": 7084
+      },
+      {
+        "facet": "format",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 69,
+        "total_count": 614
+      },
+      {
+        "facet": "discipline",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 206,
+        "total_count": 3692
+      },
+      {
+        "facet": "source",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 18,
+        "total_count": 5305
+      },
+      {
+        "facet": "source-2",
+        "status": "gap",
+        "reason": "The SSH Open Marketplace exposes no secondary source facet.",
+        "values_count": null,
+        "total_count": null
+      },
+      {
+        "facet": "subjects",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 2095,
+        "total_count": 14049
+      }
+    ]
+  },
+  {
+    "catalogue_id": "clarin-vlo",
+    "version_id": "0ab9a0d0-3076-4fd4-9f33-b6670f08266b",
+    "total_resources": 3526109,
+    "harvest_at": "2026-12-07T05:02:34.317298Z",
+    "harvest_status": "success",
+    "harvest_error": null,
+    "vocabularies": [
+      "unesco-thesaurus",
+      "lcsh",
+      "iso-639-3",
+      "olac-disciplines",
+      "clarin-ccr"
+    ],
+    "facet_exposures": [
+      {
+        "facet": "resource-type",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 505,
+        "total_count": 687711
+      },
+      {
+        "facet": "format",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 157,
+        "total_count": 1412156
+      },
+      {
+        "facet": "discipline",
+        "status": "gap",
+        "reason": "CLARIN VLO does not expose a discipline facet.",
+        "values_count": null,
+        "total_count": null
+      },
+      {
+        "facet": "source",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 62,
+        "total_count": 679039
+      },
+      {
+        "facet": "source-2",
+        "status": "gap",
+        "reason": "CLARIN VLO exposes no secondary source facet.",
+        "values_count": null,
+        "total_count": null
+      },
+      {
+        "facet": "subjects",
+        "status": "exposed",
+        "reason": null,
+        "values_count": 79802,
+        "total_count": 747203
+      }
+    ]
   }
 ]
