@@ -1,0 +1,618 @@
+[
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_article",
+    "count": 13015195
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_text",
+    "count": 6740123
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "other",
+    "count": 6624961
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_thesis",
+    "count": 3284115
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_book",
+    "count": 1786224
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_conference",
+    "count": 1226487
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_report",
+    "count": 946287
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_image",
+    "count": 892695
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_review",
+    "count": 528561
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_dataset",
+    "count": 429549
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_book-part",
+    "count": 156078
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_manuscript",
+    "count": 88884
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_video",
+    "count": 63907
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_periodical",
+    "count": 62604
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "undefined",
+    "count": 58089
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_preprint",
+    "count": 39388
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_map",
+    "count": 30816
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_audio",
+    "count": 10517
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_learning-object",
+    "count": 9515
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_software",
+    "count": 7671
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_bibliography",
+    "count": 630
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "resource-type",
+    "value": "typ_blog-post",
+    "count": 516
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "hist",
+    "count": 7806545
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "socio",
+    "count": 4837529
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "lang",
+    "count": 4210157
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "phil",
+    "count": 3741015
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "scipo",
+    "count": 3476935
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "edu",
+    "count": 3419396
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "psy",
+    "count": 3126443
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "litt",
+    "count": 2637018
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "envir",
+    "count": 2614401
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "art",
+    "count": 2365970
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "droit",
+    "count": 2302952
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "geo",
+    "count": 2265989
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "musiq",
+    "count": 2258239
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "eco",
+    "count": 2199368
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "manag",
+    "count": 1940793
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "info",
+    "count": 1863143
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "hisphilso",
+    "count": 1559571
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "anthro-se",
+    "count": 1354155
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "demo",
+    "count": 1342089
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "relig",
+    "count": 1340331
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "archeo",
+    "count": 1069245
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "archi",
+    "count": 1061242
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "stat",
+    "count": 710811
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "genre",
+    "count": 459797
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "class",
+    "count": 454160
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "museo",
+    "count": 239830
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "discipline",
+    "value": "anthro-bio",
+    "count": 99872
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "base",
+    "count": 24908275
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "isidore",
+    "count": 2758771
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "doaj",
+    "count": 2106087
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "HAL",
+    "count": 1775988
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "German National Library (DNB)",
+    "count": 1670943
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Persée",
+    "count": 1268238
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "openedition",
+    "count": 447073
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "bibliotekanauki",
+    "count": 321248
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "econstor",
+    "count": 285109
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "openaire",
+    "count": 197819
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "ekt",
+    "count": 153786
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "hrcak",
+    "count": 71692
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Canal-U",
+    "count": 60224
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Universidad Complutense de Madrid",
+    "count": 54491
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "zrcsazu",
+    "count": 40095
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "RECYT",
+    "count": 39555
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "cessda",
+    "count": 26270
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "OAPEN",
+    "count": 11010
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "clarin",
+    "count": 6715
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "coimbra",
+    "count": 2841
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Federal University of Santa Catarina",
+    "count": 1875
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Universidad de Córdoba",
+    "count": 1490
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Pontifical Catholic University of Chile",
+    "count": 1187
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Zurich University of Applied Sciences",
+    "count": 900
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Chulalongkorn University",
+    "count": 514
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Antwerp",
+    "count": 470
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Granada",
+    "count": 438
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Trento",
+    "count": 406
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Nicolaus Copernicus University in Toruń",
+    "count": 396
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Vigo",
+    "count": 390
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Valladolid",
+    "count": 335
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Barcelona",
+    "count": 324
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Jaume I University",
+    "count": 289
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Autonomous University of Barcelona",
+    "count": 223
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Porto",
+    "count": 215
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "University of Salamanca",
+    "count": 170
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "European Association for Studies in Screen Translation",
+    "count": 166
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Cessumex",
+    "count": 37
+  },
+  {
+    "catalogue_id": "gotriple",
+    "version_id": "0effffba-01fc-4b81-9530-56ac19d2d93b",
+    "facet": "source",
+    "value": "Ban Dvor",
+    "count": 16
+  }
+]
